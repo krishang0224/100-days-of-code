@@ -1,4 +1,3 @@
-// Find the longest word in a sentence.
 #include <stdio.h>
 
 int main(){

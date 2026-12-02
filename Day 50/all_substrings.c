@@ -1,4 +1,3 @@
-// Print all sub-strings of a string.
 #include <stdio.h>
 
 int main(){

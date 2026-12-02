@@ -1,4 +1,3 @@
-// Reverse a string.
 #include <stdio.h>
 
 int main(){

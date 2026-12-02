@@ -1,4 +1,3 @@
-// Delete an element from an array.
 #include <stdio.h>
 
 int main(){

@@ -1,8 +1,3 @@
-/*
-Write a program to take a string input. Change it to sentence case.
-*/
-// Input: one line, at most 999 characters.
-// Follow the examples: capitalize each word and keep punctuation.
 #include <stdio.h>
 #include <ctype.h>
 

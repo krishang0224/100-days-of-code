@@ -1,4 +1,3 @@
-// Print initials of a name with the surname displayed in full.
 #include <stdio.h>
 
 int main(){
